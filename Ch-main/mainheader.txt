@@ -2215,11 +2215,8 @@ cherry/.pic={
 }
 \SetupExSheets[question]{name=}
 \NewTasks[style=multiplechoice]{choices}[\choice]
+\NewQuSolPair{mcquestion}[name=MC]{mcsolution}
 
-
-%\usepackage{enumitem}
-%\setlist{nosep}\setlist{nolistsep}\setlist[itemize]{noitemsep, topsep=0pt}
-%
 
 
 
@@ -5965,6 +5962,38 @@ pic[scale=0.5] () at (3,0) {\chapterfruit} ;
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ %%%TASK ENVIROMNENT FOR MC RANDOMIZED
+\RenewTasks[label = (\alph*),       % Sets labels to (a), (b), (c)... instead of a), b), c)
+  label-format = \bfseries, % Makes labels bold
+  label-width = 1.5em,      % Adjusts space reserved for the label
+  column-sep = 0.1em,         % Sets horizontal space between columns
+  item-indent = 2em,         % Sets indentation for the items
+  after-item-skip = 0.3em,
+  label-align=left,
+  label-offset=0.1em,
+]{tasks}[\task](2)
 
+\ExplSyntaxOn
+\cs_set_protected:Npn \tasks_environment:nnnn #1#2#3#4
+  {
+    \bool_if:NT \l__tasks_debug_bool { \dim_set:Nn \fboxsep {0pt} }
+    \seq_set_split:Nnn \l__tasks_seq {#3} {#4}
+    \seq_pop_left:NN \l__tasks_seq \l__tasks_tmpa_tl
+    \seq_shuffle:N \l__tasks_seq % <<< this is added
+    \tl_if_blank:VF \l__tasks_tmpa_tl 
+      { \msg_warning:nnVn {tasks}{no-item} \l__tasks_tmpa_tl {#3} }
+    \int_gset:Nn \g__tasks_total_items_int
+      { \seq_count:N \l__tasks_seq }
+    \UseInstance {tasks} {#1}
+      { \g__tasks_total_items_int } 
+      {#2}
+      { }
+    \seq_clear:N \l__tasks_seq
+  }
+\ExplSyntaxOff
+\newcommand{\showtheanswermc}{\leavevmode\makebox[0pt][r]{\large$\star$\hspace{1.5em}}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
