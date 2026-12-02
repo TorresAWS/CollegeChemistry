@@ -2213,7 +2213,7 @@ cherry/.pic={
   counter-within = chapter ,
   counter-format = ch.qu\IfQuestionSubtitleT{:} ,
 }
-\SetupExSheets[question]{name=}
+\SetupExSheets[question]{name=P}
 \NewTasks[style=multiplechoice]{choices}[\choice]
 \NewQuSolPair{mcquestion}[name=MC]{mcsolution}
 
