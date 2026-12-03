@@ -1,0 +1,52 @@
+
+%%%%%PROBLEM
+\begin{mcquestion}[ID=\the\value{numA}]
+%TAG= 202
+Using the data regarding the entropy change of a system ($\Delta S $, in J$\cdot$ K$^{-1}$) in which a reaction happens and the entropy change of its surroundings ($\Delta S_{surr}$, in J$\cdot$ K$^{-1}$), select the TRUE statement. The reaction is...\\
+\begin{adjustbox}{width=0.5\columnwidth,center}
+ \fontfamily{ppl}\selectfont
+\begin{tabular}{lllll}
+\toprule
+                                        $\Delta S $&&  $\Delta S_{surr}$    &&   $\Delta S_{univ}$                 \\
+\midrule
+        100     && 100    &&200          \\
+%\midrule
+%        -100    && 100    &&0          \\
+%\midrule
+%         50      && -100    &&-50          \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\setlength{\parskip}{-0.1em}\begin{tasks}(2)
+\task   \emph{non}spontaneous
+\task   exothermic
+\task   in equilibrium
+\task\label{tsk:answer} spontaneous
+\task   None of the others
+\end{tasks}
+\end{mcquestion}
+\begin{solution}
+\ref{tsk:answer}
+\hspace{0.1cm}\end{solution}\stepcounter{numA}%%%%%%%%%%%%
+
+
+
+
+%%%%%PROBLEM
+\begin{mcquestion}[ID=\the\value{numA}]
+%TAG= 202
+ 
+Ethylene has a boiling entropy change ($\Delta$ S$^{\circ}_{vap}$) of 80 J$\cdot$ mol$^{-1}\cdot$ K$^{-1}$ and an enthalpy of vaporization ($\Delta$ H$^{\circ}_{vap}$) of about 113 kJ$\cdot$mol$^{-1}$. Its normal boiling point is 170 K. The  standard entropy of the surroundings during the vaporization would be
+\setlength{\parskip}{-0.1em}\begin{tasks}(2)
+\task  80 J$\cdot$ mol$^{-1}\cdot$ K$^{-1}$
+\task  $-$80 J$\cdot$ mol$^{-1}\cdot$ K$^{-1}$
+\task  200 J$\cdot$ mol$^{-1}\cdot$ K$^{-1}$
+\task\label{tsk:answer}-665 J$\cdot$ mol$^{-1}\cdot$ K$^{-1}$
+\task   None of the others
+\end{tasks}
+\end{mcquestion}
+\begin{solution}
+\ref{tsk:answer}
+\hspace{0.1cm}\end{solution}\stepcounter{numA}%%%%%%%%%%%%
+
+

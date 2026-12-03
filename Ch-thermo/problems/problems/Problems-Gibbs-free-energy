@@ -35,7 +35,7 @@ Indicate if the following compounds are stable ($G^{\circ}_f$ in KJ/mol is given
 
 \begin{question}[ID=\the\value{numA}]\SetQuestionProperties{section-title=\nameref{sec:units}}
 %TAG= 202
-Compute the standard Gibbs free energy for the following reaction:\\
+Compute the standard Gibbs free energy for the oxidation of ammonia:\\
 \begin{adjustbox}{width=\columnwidth,center}
  \fontfamily{ppl}\selectfont
 \begin{tabular}{llllllll}
@@ -61,7 +61,7 @@ Compute the standard Gibbs free energy for the following reaction:\\
 
 \begin{question}[ID=\the\value{numA}]\SetQuestionProperties{section-title=\nameref{sec:units}}
 %TAG= 202
-Compute the standard Gibbs free energy for the following reaction:\\
+Compute the standard Gibbs free energy for the reduction of iron(III) oxide:\\
 \begin{adjustbox}{width=\columnwidth,center}
  \fontfamily{ppl}\selectfont
 \begin{tabular}{llllllll}
@@ -91,7 +91,7 @@ Compute the standard Gibbs free energy for the following reaction:\\
 
 \begin{question}[ID=\the\value{numA}]\SetQuestionProperties{section-title=\nameref{sec:units}}
 %TAG= 202
-Compute the standard Gibbs free energy for the following reaction at 298K:\\
+Compute the standard Gibbs free energy for the oxidation of carbon monoxide at 298K:\\
 \begin{adjustbox}{width=\columnwidth,center}
  \fontfamily{ppl}\selectfont
 \begin{tabular}{llllllll}
@@ -118,7 +118,7 @@ Compute the standard Gibbs free energy for the following reaction at 298K:\\
 
 \begin{question}[ID=\the\value{numA}]\SetQuestionProperties{section-title=\nameref{sec:units}}
 %TAG= 202
-Compute the standard Gibbs free energy for the following reaction at 298K:\\
+Compute the standard Gibbs free energy for the oxidation of iron(III) oxide at 298K:\\
 \begin{adjustbox}{width=\columnwidth,center}
  \fontfamily{ppl}\selectfont
 \begin{tabular}{llllllll}
@@ -218,8 +218,8 @@ Use the following thermodynamic data to predict the temperature range over which
 For the following reaction, the $\Delta H^{\circ}(KJ/mol)$ is -800KJ whereas  $\Delta S^{\circ}(J/K)$ is -5J/K:
 \begin{center}\ce{2O2_{(g)} + CH4_{(g)} -> 2H2O_{(g)} + CO2_{(g)}	}\end{center}
 \begin{inparaenum}[(a)]
-\item Calculate $\Delta G^{\circ}$ at 298K  %    -798 KJ 
-\item Calculate $\Delta G^{\circ}$ at 1000K  %    -795 KJ 
+\item Calculate $\Delta G$ at 298K  %    -798 KJ 
+\item Calculate $\Delta G$ at 1000K  %    -795 KJ 
 \item In which temperature range will the reaction proceed spontaneously  % below 16000K      
   \end{inparaenum}
 \end{question}
@@ -236,9 +236,9 @@ For the following reaction, the $\Delta H^{\circ}(KJ/mol)$ is -800KJ whereas  $\
 For the following reaction, the $\Delta H^{\circ}(KJ/mol)$ is 119KJ whereas  $\Delta S^{\circ}(J/K)$ is 354J/K:
 \begin{center}\ce{CO(NH2)_2_{(aq)} + H2O_{(l)} -> CO2_{(g)} + 2NH3_{(g)}	}\end{center}
 \begin{inparaenum}[(a)]
-\item Calculate $\Delta G^{\circ}$ at 298K  %    13 KJ 
-\item Calculate $\Delta G^{\circ}$ at 100K  %    84 KJ 
-\item Calculate $\Delta G^{\circ}$ at 400K  %    -23 KJ 
+\item Calculate $\Delta G$ at 298K  %    13 KJ 
+\item Calculate $\Delta G$ at 100K  %    84 KJ 
+\item Calculate $\Delta G$ at 400K  %    -23 KJ 
 \item In which temperature range will the reaction proceed spontaneously  % above 336K      
   \end{inparaenum}
 \end{question}

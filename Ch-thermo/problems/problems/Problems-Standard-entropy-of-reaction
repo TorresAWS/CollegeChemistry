@@ -123,7 +123,7 @@ Predict the sign ($>0$, $<0$ or $\simeq 0$) of the standard entropy change for t
 
 \begin{question}[ID=\the\value{numA}]\SetQuestionProperties{section-title=\nameref{sec:units}}
 %TAG= 202
-Compute the standard entropy change for the following reaction filling the table below:\\
+Compute the standard entropy change for the following reaction, filling the table below:\\
 \begin{adjustbox}{width=\columnwidth,center}
  \fontfamily{ppl}\selectfont
 \begin{tabular}{llllllll}
@@ -137,13 +137,13 @@ Compute the standard entropy change for the following reaction filling the table
  $S^{\circ}\cdot n$&	&	&     & &     & &        \\
  
   \midrule
-  $\Delta S^{\circ}(J/molK) $ & \multicolumn{7}{c}{ 	}     \\
+  $\Delta S^{\circ}(J/K) $ & \multicolumn{7}{c}{ 	}     \\
 \bottomrule
 \end{tabular} 
 \end{adjustbox} 
 \end{question}
 \begin{solution}
- $-5.9$KJ/molK
+ $-5.9$J/K
 \hspace{0.1cm}\end{solution}\stepcounter{numA}%%%%%%%%%%%% 
 
 \begin{question}[ID=\the\value{numA}]\SetQuestionProperties{section-title=\nameref{sec:units}}
@@ -162,20 +162,20 @@ Compute the standard entropy change for the following reaction:\\
  $S^{\circ}\cdot n$&	&	&     & &     & &        \\
  
   \midrule
-  $\Delta S^{\circ}(J/molK) $ & \multicolumn{7}{c}{ 	}     \\
+  $\Delta S^{\circ}(J/K) $ & \multicolumn{7}{c}{ 	}     \\
 \bottomrule
 \end{tabular} 
 \end{adjustbox} 
 \end{question}
 \begin{solution}
- $-262.1$KJ/molK
+ $-262.1$J/K
 \hspace{0.1cm}\end{solution}\stepcounter{numA}%%%%%%%%%%%% 
 
 
 
 \begin{question}[ID=\the\value{numA}]\SetQuestionProperties{section-title=\nameref{sec:units}}
 %TAG= 202
-Compute the standard entropy change for the following reaction:\\
+Compute the standard entropy change for the water splitting reaction:\\
 \begin{adjustbox}{width=\columnwidth,center}
  \fontfamily{ppl}\selectfont
 \begin{tabular}{llllllll}
@@ -189,7 +189,7 @@ Compute the standard entropy change for the following reaction:\\
  $S^{\circ}\cdot n$&	&	&     & &     & &        \\
  
   \midrule
-  $\Delta S^{\circ}(J/molK) $ & \multicolumn{7}{c}{ 	}     \\
+  $\Delta S^{\circ}(J/K) $ & \multicolumn{7}{c}{ 	}     \\
 \bottomrule
 \end{tabular} 
 \end{adjustbox} 
@@ -202,7 +202,7 @@ Compute the standard entropy change for the following reaction:\\
 
 \begin{question}[ID=\the\value{numA}]\SetQuestionProperties{section-title=\nameref{sec:units}}
 %TAG= 202
-Compute the standard entropy change for the following reaction:\\
+Compute the standard entropy change for the reduction of iron(III) oxide:\\
 \begin{adjustbox}{width=\columnwidth,center}
  \fontfamily{ppl}\selectfont
 \begin{tabular}{llllllll}
@@ -216,7 +216,7 @@ Compute the standard entropy change for the following reaction:\\
  $S^{\circ}\cdot n$&	&	&     & &     & &        \\
  
   \midrule
-  $\Delta S^{\circ}(J/molK) $ & \multicolumn{7}{c}{ 	}     \\
+  $\Delta S^{\circ}(J/K) $ & \multicolumn{7}{c}{ 	}     \\
 \bottomrule
 \end{tabular} 
 \end{adjustbox} 
@@ -229,7 +229,7 @@ Compute the standard entropy change for the following reaction:\\
 
 \begin{question}[ID=\the\value{numA}]\SetQuestionProperties{section-title=\nameref{sec:units}}
 %TAG= 202
-Compute the standard entropy of the missing molecule given the entropy change for the following reaction:\\
+Compute the standard entropy of the missing molecule given the entropy change for the reduction of nitrogen monoxide:\\
 \begin{adjustbox}{width=\columnwidth,center}
  \fontfamily{ppl}\selectfont
 \begin{tabular}{llllllll}
@@ -243,7 +243,7 @@ Compute the standard entropy of the missing molecule given the entropy change fo
  $S^{\circ}\cdot n$&	&	&     & &     & &        \\
  
   \midrule
-  $\Delta S^{\circ}(J/molK) $ & \multicolumn{7}{c}{-315.29 	}     \\
+  $\Delta S^{\circ}(J/K) $ & \multicolumn{7}{c}{-315.29 	}     \\
 \bottomrule
 \end{tabular} 
 \end{adjustbox} 
@@ -255,7 +255,7 @@ Compute the standard entropy of the missing molecule given the entropy change fo
 
 \begin{question}[ID=\the\value{numA}]\SetQuestionProperties{section-title=\nameref{sec:units}}
 %TAG= 202
-Compute the standard entropy of the missing molecule given the entropy change for the following reaction:\\
+Compute the standard entropy of the missing molecule given the entropy change for the oxidation of sulfur monoxide:\\
 \begin{adjustbox}{width=\columnwidth,center}
  \fontfamily{ppl}\selectfont
 \begin{tabular}{llllllll}
@@ -269,7 +269,7 @@ Compute the standard entropy of the missing molecule given the entropy change fo
  $S^{\circ}\cdot n$&	&	&     & &     & &        \\
  
   \midrule
-  $\Delta S^{\circ}(J/molK) $ & \multicolumn{7}{c}{-7.5 	}     \\
+  $\Delta S^{\circ}(J/K) $ & \multicolumn{7}{c}{-7.5 	}     \\
 \bottomrule
 \end{tabular} 
 \end{adjustbox} 

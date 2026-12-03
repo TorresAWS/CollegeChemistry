@@ -40,12 +40,17 @@
 
 
 
-%\providetoggle{printStarInMCAnswers}\settoggle{printStarInMCAnswers}{\printStarInMCAnswers}\iftoggle{printStarInMCAnswers}{\newcommand{\checkedstar}{}}{\newcommand{\checkedstar}{\showtheanswermc}}
-%{\begin{center}\textsc{\textbf{Multiple Choice Questions }}\par\end{center}}
-%
-%{\raggedright\textsc{\textbf{Spontaneity }}\par}
-%\import{../\chapterlabel/problems/problems/}{MC-spontaneity}
-
+\providetoggle{printMC}\settoggle{printMC}{\printMC}\iftoggle{printMC}{
+{\begin{center}\textsc{\textbf{Multiple Choice Questions }}\par\end{center}}
+\import{../\chapterlabel/problems/problems/}{MC-spontaneity}
+\import{../\chapterlabel/problems/problems/}{MC-entropy}
+\import{../\chapterlabel/problems/problems/}{MC-standard-molar-entropy}
+\import{../\chapterlabel/problems/problems/}{MC-calculating-entropy-changes}
+\import{../\chapterlabel/problems/problems/}{MC-Standard-entropy-of-reaction}
+\import{../\chapterlabel/problems/problems/}{MC-The-second-and-third-law-of-thermodynamics}
+\import{../\chapterlabel/problems/problems/}{MC-Gibbs-free-energy}
+}{    
+}
 
 
 \end{multicols*} \providetoggle{showfinalanswers}\settoggle{showfinalanswers}{\showfinalanswers}\iftoggle{showfinalanswers}{

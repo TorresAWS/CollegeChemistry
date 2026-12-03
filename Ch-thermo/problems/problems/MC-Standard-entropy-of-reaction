@@ -1,0 +1,79 @@
+
+
+%%%%%PROBLEM
+\begin{mcquestion}[ID=\the\value{numA}]
+%TAG= 202
+Select the reaction resulting in an entropy decrease
+\setlength{\parskip}{-0.1em}\begin{tasks}(1)
+\task  \ce{C3H8_{(g)} + O_2_{(g)} -> 3CO_{(g)} + 4H2_{(g)}}
+\task  \ce{CH_4_{(g)} + O_2_{(g)} -> CO2_{(g)} + H_{2}O_{(g)}}
+\task   \ce{CO2_{(g)} + H_{2}O_{(g)}  -> CH_4_{(g)} + O_2_{(g)} }
+\task\label{tsk:answer}\ce{NH3_{(g)} + HCl_{(g)} -> NH4Cl_{(g)}}
+\task   None of the others
+\end{tasks}
+\end{mcquestion}
+\begin{solution}
+\ref{tsk:answer}
+\hspace{0.1cm}\end{solution}\stepcounter{numA}%%%%%%%%%%%%
+
+
+%%%%%PROBLEM
+\begin{mcquestion}[ID=\the\value{numA}]
+%TAG= 202
+Compute the standard entropy change for the following reaction filling the table below:\\
+\begin{adjustbox}{width=\columnwidth,center}
+ \fontfamily{ppl}\selectfont
+\begin{tabular}{llllllll}
+\toprule
+ &                   \ce{CO2_{(g)}}                     &\ce{+}   &   \ce{2H2O_{(g)}}    &\ce{->}     &\ce{CH4_{(g)}}        &\ce{+} &   \ce{2O2_{(g)}}            \\
+\midrule
+ $S^{\circ}(J/molK)$&   213   &       &   188.7  & &186.3      & &  205      \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\setlength{\parskip}{-0.1em}\begin{tasks}(2)
+\task  $+$6J$\cdot$ K$^{-1}$
+\task  $+$262J$\cdot$ K$^{-1}$
+\task  $-$262J$\cdot$ K$^{-1}$
+\task\label{tsk:answer}$+$6J$\cdot$ K$^{-1}$
+\task   None of the others
+\end{tasks}
+\end{mcquestion}
+\begin{solution}
+\ref{tsk:answer}
+\hspace{0.1cm}\end{solution}\stepcounter{numA}%%%%%%%%%%%%
+
+
+
+%%%%%PROBLEM
+\begin{mcquestion}[ID=\the\value{numA}]
+%TAG= 202
+Use the data below to calculate the standard entropy of solid glucose (\ce{C6H_{12}O_6_{(s)}}) given that the entropy change for the photosynthesis is  $-262.1$J/K:\\
+\begin{adjustbox}{width=\columnwidth,center}
+ \fontfamily{ppl}\selectfont
+\begin{tabular}{llllllll}
+\toprule
+ &                                      \ce{6CO2_{(g)}}&\ce{+}  & \ce{6H2O_{(l)}}    &\ce{->}    &\ce{C6H_{12}O_6_{(s)}}     &\ce{+} &\ce{6O2_{(g)}}        \\
+\midrule
+ $S^{\circ}(J/molK)$&   213.7   &       & 69.95    & &      & & 205.1       \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\setlength{\parskip}{-0.1em}\begin{tasks}(2)
+\task  $+$10J$\cdot$ K$^{-1}$
+\task  $-$2092J$\cdot$ K$^{-1}$
+\task  $-$250J$\cdot$ K$^{-1}$
+\task\label{tsk:answer}$+$209J$\cdot$ K$^{-1}$
+\task   None of the others
+\end{tasks}
+\end{mcquestion}
+\begin{solution}
+\ref{tsk:answer}
+\hspace{0.1cm}\end{solution}\stepcounter{numA}%%%%%%%%%%%%
+
+
+
+
+
+
+

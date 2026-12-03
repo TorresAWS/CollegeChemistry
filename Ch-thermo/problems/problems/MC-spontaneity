@@ -1,20 +1,36 @@
  
 %%%%%PROBLEM
 \begin{mcquestion}[ID=\the\value{numA}]
-%TAG= 201
-%TAG= 121
-Calculate the number of molecules in:
- \lipsum[2-2]
-\setlength{\parskip}{-0.1em}\begin{tasks}(2)
-\task   a
-\task   b
-\task   c
-\task   d
-\task\checkedstar\label{tsk:answer}  e 
+%TAG= 202
+The ultimate goal of thermodynamics is to predict spontaneity. Which of the following processes is spontaneous in nature:
+\setlength{\parskip}{-0.1em}\begin{tasks}(1)
+\task   Water boiling at 50$^{\circ}$C and 1atm
+\task   Ice melting at -10$^{\circ}$C
+\task   Water flowing up a river
+\task   None of the others
+\task\label{tsk:answer}Diamond  becoming graphite
 \end{tasks}
 \end{mcquestion}
 \begin{solution}
 \ref{tsk:answer}
 \hspace{0.1cm}\end{solution}\stepcounter{numA}%%%%%%%%%%%%
+
+
+%%%%%PROBLEM
+\begin{mcquestion}[ID=\the\value{numA}]
+%TAG= 202
+The ultimate goal of thermodynamics is to predict spontaneity. Which of the following processes is non spontaneous in nature:
+\setlength{\parskip}{-0.1em}\begin{tasks}(1)
+\task   Ice melting at 10$^{\circ}$C
+\task   Rolling a ball down a hill
+\task   Nails rusting in presence of air
+\task   An electron moving to a lower energy level
+\task\label{tsk:answer}The photosyntesis
+\end{tasks}
+\end{mcquestion}
+\begin{solution}
+\ref{tsk:answer}
+\hspace{0.1cm}\end{solution}\stepcounter{numA}%%%%%%%%%%%%
+
 
 

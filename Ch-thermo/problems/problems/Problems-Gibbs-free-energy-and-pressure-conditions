@@ -177,16 +177,10 @@ Many industrial processes require the use of hydrogen gas. Before the early 20th
  \item -1 KJ/mol; no
  \item 106KJ/mol; no
 \item Increasing T disfavours spontaneity as the reaction is exergonic. Decreasing the pressure of products favours spontaneity.
-\begin{tabular}{|c|c|c|c|}
-\hline
-\multicolumn{4}{c}{Pressure}\\\hline
-&Conditions 1 & Conditions 2 & Conditions3 \\
-\hline
-100K&$+283$ &$+310$  &$324$      \\\hline
-298K& $-81$&$-1$  & $+39$     \\\hline
-500K&$-454$ &$-318$  &$-250$      \\
-\hline
-\end{tabular}
+ \item
+ $+283$(Conditions 1, 100K) ,$+310$(Conditions 2, 100K)  ,$324$(Conditions 3, 100K);
+  $-81$(Conditions 1, 298K)   ,$-1$(Conditions 2, 298K)  , $+39$(Conditions 3, 298K)    ;
+   $-454$(Conditions 1, 500K)   ,$-318$(Conditions 2, 500K)   ,$-250$(Conditions 3, 500K)      
     \end{inparaenum}
 \hspace{0.1cm}\end{solution}\stepcounter{numA}%%%%%%%%%%%% 
 
@@ -246,16 +240,9 @@ Iron(III) oxide can be reduced with graphite to produce pure iron and carbon dio
  \item $-$15.7 KJ/mol; yes
  \item 14.2KJ/mol; no
  \item Increasing T favours spontaneity as the reaction is endergonic. Decreasing the pressure of products favours spontaneity.
- \begin{tabular}{|c|c|c|c|}
-\hline
-\multicolumn{4}{c}{Pressure}\\\hline
-&Conditions 1 & Conditions 2 & Conditions3 \\
-\hline
-100K&$+283$ &$+310$  &$324$      \\\hline
-298K& $-81$&$-1$  & $+39$     \\\hline
-500K&$-454$ &$-318$  &$-250$      \\
-\hline
-\end{tabular}
+  \item  $+283$(Conditions 1, 100K) ;   $+310$(Conditions 2, 100K)     ;   $324$(Conditions 3, 100K)        ;
+  $-81$(Conditions 1, 298K)    &    $-1$(Conditions 2, 298K)  & $+39$(Conditions 3, 298K) ;     
+   $-454$(Conditions 1, 500K) &$-318$(Conditions 2, 500K)  &$-250$(Conditions 3, 500K)      
       \end{inparaenum} 
 \hspace{0.1cm}\end{solution}\stepcounter{numA}%%%%%%%%%%%% 
 
