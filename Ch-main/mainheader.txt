@@ -5992,7 +5992,7 @@ pic[scale=0.5] () at (3,0) {\chapterfruit} ;
     \seq_clear:N \l__tasks_seq
   }
 \ExplSyntaxOff
-\newcommand{\showtheanswermc}{\leavevmode\makebox[0pt][r]{\large$\star$\hspace{1.5em}}}
+%\newcommand{\showtheanswermc}{\leavevmode\makebox[0pt][r]{\large$\star$\hspace{1.5em}}}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 

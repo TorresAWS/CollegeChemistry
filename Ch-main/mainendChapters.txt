@@ -6,7 +6,7 @@
 \newcommand\showfinalanswers{true}                              %%TRUEfor showing answers false for not
 \newcommand\ShowUneditedText{true}                              %%TRUEfor showing unedited text
 \newcommand\printOddAnswers{true}                              %%TRUE for printing only odd answ, truefor all 
-\newcommand\printStarInMCAnswers{false}                         %%TRUE for printing a star in the MC correct answer
+\newcommand\printMC{false}                         %%TRUE for printing a star in the MC correct answer
 \providetoggle{chem121}\settoggle{chem121}{\chemversionhealthalied}\iftoggle{chem121}{\title{GOB Chemistry}       }{ \title{College Chemistry}}
 \begin{document} 
 \providetoggle{hideContentEnd}\settoggle{hideContentEnd}{\HideContent}\iftoggle{hideContentEnd}{       }{ \subfile{../\ChapterNameLabel/\ChapterNameLabel.tex}  }
